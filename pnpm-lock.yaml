@@ -56,7 +56,7 @@ importers:
         version: 8.0.1(@babel/core@8.0.1)
       apidoc:
         specifier: ^1.0.0
-        version: 1.2.0(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)
+        version: 1.2.0(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)
       autoprefixer:
         specifier: ^10.2.6
         version: 10.5.0(postcss@8.5.24)
@@ -70,8 +70,8 @@ importers:
         specifier: ^17.0.0
         version: 17.0.1
       cssnano:
-        specifier: ^9.0.0
-        version: 9.9.0(postcss@8.5.24)
+        specifier: ^10.0.0
+        version: 10.0.1(postcss@8.5.24)
       del:
         specifier: ^5.1.0
         version: 5.1.0
@@ -2034,6 +2034,11 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
+  baseline-browser-mapping@2.11.42:
+    resolution: {integrity: sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
   batch@0.6.1:
     resolution: {integrity: sha512-x+VAiMRL6UPkx+kudNvxTl6hB2XNNCG2r+7wixVfIYwu/2HKRXimwQyaumLjMveWvT2Hkd/cAJw+QBMfJ/EKVw==}
 
@@ -2159,6 +2164,11 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
+  browserslist@4.29.6:
+    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
+
   bs-recipes@1.3.4:
     resolution: {integrity: sha512-BXvDkqhDNxXEjeGM8LFkSbR+jzmP/CYpCiVKYn+soB1dDldeU15EBNDkwVXndKuX35wnNUaPd0qSoQEAkmQtMw==}
 
@@ -2230,14 +2240,14 @@ packages:
     resolution: {integrity: sha512-DLIsRzJVBQu72meAKPkWQOLcujdXT32hwdfnkI1frSiSRMK1MofjKHf+MEx0SB6fjEFXL8fBDv1dKymBlOp4Qw==}
     engines: {node: '>=0.10.0'}
 
-  caniuse-api@4.0.0:
-    resolution: {integrity: sha512-B0hQ1OLyJuHTQSOWXvwibWqM6DCoqJdvBA6X1S/53bd4XU7LJ1yurIPlrsouol3mw1jh9pGI4ivubSpmJeIqCA==}
-
   caniuse-lite@1.0.30001799:
     resolution: {integrity: sha512-hG1bReV+OUU+MOqK4t/ZWI0tZOyz3rqS9XuhOUz1cIcbwBKjOyJEJuw9ER5JuNyqxNk8u/JUVbGibBOL1yrjFw==}
 
   caniuse-lite@1.0.30001815:
     resolution: {integrity: sha512-uDybUEyfgbyJJ93J1vikTylBX31AkdVYeVPeffMQpf8XN7hSfr0oZOn4VFOIMNvtU5+rHvC5Udg2TgtJKHm23Q==}
+
+  caniuse-lite@1.0.30001830:
+    resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
 
   canvas@2.11.2:
     resolution: {integrity: sha512-ItanGBMrmRV7Py2Z+Xhs7cT+FNt5K0vPL4p9EZ/UX/Mu7hFbkxSjKF2KVtPwX7UYWp7dRKnrTvReflgrItJbdw==}
@@ -2558,11 +2568,11 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  cssnano@9.9.0:
-    resolution: {integrity: sha512-JS914Th2NRk2979JHJvbE3UjPtLmyXtPnr23NNul9BOQwEt9r/A2aM1STrKtKHAPc3XRaUDwMoqkXnjEpgHkAw==}
+  cssnano@10.0.1:
+    resolution: {integrity: sha512-DQme3LsWE8PlaM4pyNY4XeCtRTLBSm1I82ovKUPcZHtsnHYbgxvxgGm187J+tyTj7j0zoWCOKClvJR/ugMu2MQ==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
     peerDependencies:
-      postcss: ^8.5.29
+      postcss: ^8.5.34
 
   csso@4.2.0:
     resolution: {integrity: sha512-wvlcdIbf6pwKEk7vHj8/Bkc0B4ylXZruLvOgs9doS5eOsOpuodOV2zJChSpkp+pRpYQLQMeF04nr3Z68Sta9jA==}
@@ -2847,6 +2857,9 @@ packages:
 
   electron-to-chromium@1.5.452:
     resolution: {integrity: sha512-cVvk1YBSj6571VmV6hdJTqj94Y79xSu8cj6Y9t6ae4Y4431z8/7EJFvu3rVp90xhfuv9BpPKUmaLfTo4+FOGBg==}
+
+  electron-to-chromium@1.5.501:
+    resolution: {integrity: sha512-UVcdnFm1UW3UZBBL/Nsi7mLqdxGqUbzW0rO0WsdEqwJr4vnFWrs93MBig2neS0TnQ5MUCwg3y91FhM/+oZE4hg==}
 
   elliptic@6.6.1:
     resolution: {integrity: sha512-RaddvvMatK2LJHqFJ+YA4WysVN5Ita9E35botqIYspQ4TkRAlCicdzKOjlyv/1Za5RyTNn7di//eEV0uTAfe3g==}
@@ -4602,6 +4615,10 @@ packages:
     resolution: {integrity: sha512-BdiKAgbfRlvfMq/XzO/AF9NPmaA8a+YpLAyAFTVFBj3gARrAIfWvNq7Q7NE4se3KgFu0KkrvQMxTS0XVnsGzHg==}
     engines: {node: '>=18'}
 
+  node-releases@2.0.67:
+    resolution: {integrity: sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg==}
+    engines: {node: '>=18'}
+
   nodemon@3.1.14:
     resolution: {integrity: sha512-jakjZi93UtB3jHMWsXL68FXSAosbLfY0In5gtKq3niLSkrWznrVBzXFNOEMJUfc9+Ke7SHWoAZsiMkNP3vq6Jw==}
     engines: {node: '>=10'}
@@ -6232,6 +6249,12 @@ packages:
 
   update-browserslist-db@1.3.4:
     resolution: {integrity: sha512-t8wonIOdQyOjtPd2VktlBu6QjTVTks6v8bSi7kd0r2Vll8TK1JYDZtRRdbmCHOAMphkZgrzK+L+vXK4pyZ8t4A==}
+    hasBin: true
+    peerDependencies:
+      browserslist: '>= 4.21.0'
+
+  update-browserslist-db@1.4.0:
+    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -8632,7 +8655,7 @@ snapshots:
 
   '@webpack-cli/configtest@1.2.0(webpack-cli@4.10.0)(webpack@5.107.2)':
     dependencies:
-      webpack: 5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
+      webpack: 5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
       webpack-cli: 4.10.0(webpack@5.107.2)
 
   '@webpack-cli/info@1.5.0(webpack-cli@4.10.0)':
@@ -8776,7 +8799,7 @@ snapshots:
       normalize-path: 3.0.0
       picomatch: 2.3.2
 
-  apidoc@1.2.0(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3):
+  apidoc@1.2.0(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3):
     dependencies:
       bootstrap: 3.4.1
       commander: 10.0.1
@@ -8795,7 +8818,7 @@ snapshots:
       prismjs: 1.30.0
       semver: 7.8.5
       style-loader: 3.3.4(webpack@5.107.2)
-      webpack: 5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
+      webpack: 5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
       webpack-cli: 4.10.0(webpack@5.107.2)
       winston: 3.19.0
     transitivePeerDependencies:
@@ -8993,6 +9016,8 @@ snapshots:
   base64id@2.0.0: {}
 
   baseline-browser-mapping@2.11.28: {}
+
+  baseline-browser-mapping@2.11.42: {}
 
   batch@0.6.1: {}
 
@@ -9258,6 +9283,14 @@ snapshots:
       node-releases: 2.0.58
       update-browserslist-db: 1.3.4(browserslist@4.29.3)
 
+  browserslist@4.29.6:
+    dependencies:
+      baseline-browser-mapping: 2.11.42
+      caniuse-lite: 1.0.30001830
+      electron-to-chromium: 1.5.501
+      node-releases: 2.0.67
+      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+
   bs-recipes@1.3.4: {}
 
   buffer-alloc-unsafe@1.1.0:
@@ -9354,14 +9387,11 @@ snapshots:
   camelcase@2.1.1:
     optional: true
 
-  caniuse-api@4.0.0:
-    dependencies:
-      browserslist: 4.29.3
-      caniuse-lite: 1.0.30001815
-
   caniuse-lite@1.0.30001799: {}
 
   caniuse-lite@1.0.30001815: {}
+
+  caniuse-lite@1.0.30001830: {}
 
   canvas@2.11.2(supports-color@5.5.0):
     dependencies:
@@ -9828,12 +9858,12 @@ snapshots:
 
   cssesc@3.0.0: {}
 
-  cssnano@9.9.0(postcss@8.5.24):
+  cssnano@10.0.1(postcss@8.5.24):
     dependencies:
       '@colordx/core': 7.5.0
       '@csstools/css-tokenizer': 4.0.3
-      browserslist: 4.29.3
-      caniuse-api: 4.0.0
+      browserslist: 4.29.6
+      caniuse-lite: 1.0.30001830
       postcss: 8.5.24
       postcss-calc: 11.3.0(postcss@8.5.24)
 
@@ -10186,6 +10216,8 @@ snapshots:
 
   electron-to-chromium@1.5.452: {}
 
+  electron-to-chromium@1.5.501: {}
+
   elliptic@6.6.1:
     dependencies:
       bn.js: 4.12.3
@@ -10398,7 +10430,7 @@ snapshots:
       json5: 2.2.3
       loader-utils: 2.0.4
       tapable: 2.3.3
-      webpack: 5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
+      webpack: 5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
       webpack-sources: 1.4.3
 
   esbuild@0.16.17:
@@ -10618,7 +10650,7 @@ snapshots:
 
   expose-loader@4.1.0(webpack@5.107.2):
     dependencies:
-      webpack: 5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
+      webpack: 5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
 
   ext-list@2.2.2:
     dependencies:
@@ -12333,6 +12365,8 @@ snapshots:
 
   node-releases@2.0.58: {}
 
+  node-releases@2.0.67: {}
+
   nodemon@3.1.14:
     dependencies:
       chokidar: 3.6.0
@@ -13726,7 +13760,7 @@ snapshots:
 
   style-loader@3.3.4(webpack@5.107.2):
     dependencies:
-      webpack: 5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
+      webpack: 5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
 
   stylelint-config-prettier@9.0.5(stylelint@18.1.0):
     dependencies:
@@ -13920,15 +13954,15 @@ snapshots:
       uuid: 3.4.0
     optional: true
 
-  terser-webpack-plugin@5.6.1(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack@5.107.2):
+  terser-webpack-plugin@5.6.1(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack@5.107.2):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.3.3
       terser: 5.48.0
-      webpack: 5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
+      webpack: 5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
     optionalDependencies:
-      cssnano: 9.9.0(postcss@8.5.24)
+      cssnano: 10.0.1(postcss@8.5.24)
       csso: 4.2.0
       esbuild: 0.16.17
       postcss: 8.5.24
@@ -14222,6 +14256,12 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
+  update-browserslist-db@1.4.0(browserslist@4.29.6):
+    dependencies:
+      browserslist: 4.29.6
+      escalade: 3.2.0
+      picocolors: 1.1.1
+
   uri-js@4.4.1:
     dependencies:
       punycode: 2.3.1
@@ -14409,7 +14449,7 @@ snapshots:
       import-local: 3.2.0
       interpret: 2.2.0
       rechoir: 0.7.1
-      webpack: 5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
+      webpack: 5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0)
       webpack-merge: 5.10.0
 
   webpack-merge@5.10.0:
@@ -14425,7 +14465,7 @@ snapshots:
 
   webpack-sources@3.5.0: {}
 
-  webpack@5.107.2(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0):
+  webpack@5.107.2(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack-cli@4.10.0):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -14447,7 +14487,7 @@ snapshots:
       neo-async: 2.6.2
       schema-utils: 4.3.3
       tapable: 2.3.3
-      terser-webpack-plugin: 5.6.1(cssnano@9.9.0(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack@5.107.2)
+      terser-webpack-plugin: 5.6.1(cssnano@10.0.1(postcss@8.5.24))(csso@4.2.0)(esbuild@0.16.17)(postcss@8.5.24)(uglify-js@3.19.3)(webpack@5.107.2)
       watchpack: 2.5.2
       webpack-sources: 3.5.0
     optionalDependencies:
