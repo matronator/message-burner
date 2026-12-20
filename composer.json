@@ -28,7 +28,7 @@
 		"ext-json": "*",
 		"defuse/php-encryption": "9999999-dev",
 		"gregwar/captcha": "9999999-dev",
-		"hashids/hashids": "5.0.2",
+		"hashids/hashids": "5.1.0",
 		"68publishers/asset": "dev-master"
     },
 	"require-dev": {
